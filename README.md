@@ -51,11 +51,11 @@ Este portfólio reúne projetos que exploram a relação entre tecnologia e nece
 
 Algumas ideias que pretendo desenvolver:
 
-- [ ] **Controle de documentos:** organização e acompanhamento de documentos e pendências.
-- [ ] **Gestão de fornecedores:** acompanhamento de solicitações, pagamentos e vencimentos.
-- [ ] **Painel administrativo:** visualização de indicadores e informações relevantes.
-- [ ] **Automação de processos:** pequenas soluções para reduzir atividades repetitivas.
-- [ ] **Aplicações web:** projetos para desenvolver e consolidar minhas habilidades de programação.
+- [x] **Controle de documentos:** organização e acompanhamento de documentos e pendências.
+- [x] **Gestão de fornecedores:** acompanhamento de solicitações, pagamentos e vencimentos.
+- [x] **Painel administrativo:** visualização de indicadores e informações relevantes.
+- [x] **Automação de processos:** pequenas soluções para reduzir atividades repetitivas.
+- [x] **Aplicações web:** projetos para desenvolver e consolidar minhas habilidades de programação.
 
 Cada projeto será uma oportunidade de aprender, experimentar e construir soluções melhores.
 
